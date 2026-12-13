@@ -1,0 +1,33 @@
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = QcomSdhciDxe
+  FILE_GUID                      = 5B3E9A12-4C7D-4F18-9E20-1A7C3D5E8B04
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = QcomSdhciEntryPoint
+
+[Sources]
+  QcomSdhciDxe.c
+
+[Packages]
+  ArmPkg/ArmPkg.dec
+  MdePkg/MdePkg.dec
+  SiliciumPkg/SiliciumPkg.dec
+
+[LibraryClasses]
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+  MemoryAllocationLib
+  MemoryMapHelperLib
+  BaseMemoryLib
+  DevicePathLib
+  TimerLib
+  DebugLib
+  IoLib
+
+[Protocols]
+  gEfiSdMmcPassThruProtocolGuid
+  gEfiDevicePathProtocolGuid
+
+[Depex]
+  TRUE

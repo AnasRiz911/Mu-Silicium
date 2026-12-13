@@ -50,10 +50,10 @@
   # SMBIOS
   #
   gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemManufacturer|"Xiaomi"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemModel|"12 Lite"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemModel|"Xiaomi 12 Lite"
   gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailModel|"taoyao"
   gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailSku|"12_Lite_taoyao"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemBoardModel|"12 Lite"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemBoardModel|"Xiaomi 12 Lite"
 
   #
   # Simple Frame Buffer
