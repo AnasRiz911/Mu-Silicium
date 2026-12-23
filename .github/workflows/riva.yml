@@ -1,0 +1,20 @@
+name: Build riva
+on: workflow_dispatch
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - name: Build
+        run: |
+          bash ./setup_env.sh -p apt
+          export CLANGPDB_AARCH64_PREFIX=aarch64-linux-gnu-
+          python3 build_uefi.py -d riva
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Mu-riva
+          path: Mu-riva.img
+          if-no-files-found: error
